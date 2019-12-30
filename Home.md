@@ -1,1 +1,1 @@
-Welcome to the leetcodeProblemSolutions wiki!
+Welcome to the Leetcode Problem Solutions wiki!
